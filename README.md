@@ -68,7 +68,7 @@ An industrial automation **Virtual Commissioning** project implementing an **Aut
 
 ## 📊 State Machine Workflow
 
-<img width="678" height="775" alt="image" src="https://github.com/user-attachments/assets/33a02730-e99a-49e6-a22a-455ccfa07194" />
+<img width="452" height="504" alt="image" src="https://github.com/user-attachments/assets/33a02730-e99a-49e6-a22a-455ccfa07194" />
 
 | State (`GVL.InState`) | Stage Name | Active Actions & Outputs | Transition Condition |
 | :---: | :--- | :--- | :--- |
