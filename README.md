@@ -120,11 +120,7 @@ codesys-factoryio-turntable-sorting/
 │   └── GVL.pdf
 └── docs/
     ├── factoryio_opcua_mapping.png
-    ├── state_diagram.png
-    ├── ladder_p1_clean.png
-    ├── ladder_p3_clean.png
-    ├── ladder_p5_clean.png
-    └── Portofolio_Sistem_Meja_Putar_Otomatis_CODESYS.pdf
+    └── state_diagram.pdf
 ```
 
 ---
