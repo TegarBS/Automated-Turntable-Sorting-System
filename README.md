@@ -11,7 +11,7 @@
 
 An industrial automation **Virtual Commissioning** project implementing an **Automated Turntable Sorting System** using **CODESYS V3** (`PLC_PRG` Ladder Diagram & `GVL`) connected to **Factory I/O** via **OPC UA (`opc.tcp://localhost:4840`)**. The system sorts incoming boxes by height (**High Box** vs. **Low Box**) using a clean **Integer Step Finite State Machine (`GVL.InState : INT`)**.
 
-<img width="1920" height="987" alt="Screenshot 2026-12-17 165714" src="https://github.com/user-attachments/assets/07256dbf-53cc-4673-bd5e-960993dad6f8" />
+<img width="1920" height="987" alt="Screenshot 2026-12-17 165714" src="https://github.com/user-attachments/assets/ac5365c9-624f-4850-b092-5ca43b64937a" />
 
 ---
 
