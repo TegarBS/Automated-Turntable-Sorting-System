@@ -68,7 +68,7 @@ An industrial automation **Virtual Commissioning** project implementing an **Aut
 
 ## 📊 State Machine Workflow
 
-![State Diagram](docs/state_diagram.png)
+<img width="678" height="775" alt="image" src="https://github.com/user-attachments/assets/33a02730-e99a-49e6-a22a-455ccfa07194" />
 
 | State (`GVL.InState`) | Stage Name | Active Actions & Outputs | Transition Condition |
 | :---: | :--- | :--- | :--- |
@@ -90,13 +90,10 @@ The program is divided into two structured blocks:
 * **Actuator & Classification Block (Rungs 8–14):** Drives conveyors (`StateON`), resets previous memory & fires `Emitter`, latches `HighState`/`LowState`, and controls `Load`, `Turn`, and `Unload` using `OR` and `EQ` function blocks.
 
 ### Rungs 1–5: Master Stop, Start, Entry, Front & High-Box Branch
-![Ladder Diagram Rung 1-5](docs/ladder_p1_clean.png)
 
 ### Rungs 6–10: Low-Box Branch, Exit Loop, Conveyors, Emitter & High Classification
-![Ladder Diagram Rung 6-10](docs/ladder_p3_clean.png)
 
 ### Rungs 11–14: Low Classification, Load, Turn & Unload Control
-![Ladder Diagram Rung 11-14](docs/ladder_p5_clean.png)
 
 ---
 
